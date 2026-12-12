@@ -31,5 +31,16 @@
     "why": "Tired of setting up DateFormatter on every screen.",
     "stack": "Swift 6, SwiftUI",
     "skills": ["Swift Development"]
+  },
+  {
+    "slug": "username-generator",
+    "title": "Username Generator",
+    "description": "A small, private username generator for iPhone, iPad, Mac and Apple Vision Pro.",
+    "url": "",
+    "type": "iOS app",
+    "tags": ["iOS Development"],
+    "why": "Wanted usernames that sound good, made without sending anything anywhere.",
+    "stack": "SwiftUI",
+    "skills": []
   }
 ]

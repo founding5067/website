@@ -9,9 +9,9 @@
 </svelte:head>
 
 <main>
-  <a class="back-link" href="/projects/{data.project.slug}/"
-    >← {data.project.title}</a
-  >
+  <a class="back-link" href="/projects/{data.project.slug}/">
+    ← {data.project.title}
+  </a>
   <h1>{data.project.title} {data.title}</h1>
   <div class="prose">{@html data.html}</div>
 </main>

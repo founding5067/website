@@ -79,9 +79,9 @@
   <nav class="link-buttons" aria-label="Elsewhere">
     {#each about.links as link}
       <a class="link-button" href={link.url} {...externalLink(link.url)}>
-        <svg viewBox="0 0 24 24" aria-hidden="true"
-          ><path d={iconPath(link.icon)} /></svg
-        >
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d={iconPath(link.icon)} />
+        </svg>
         {link.label}
       </a>
     {/each}
@@ -89,9 +89,9 @@
 
   <section id="projects">
     <h2>
-      <svg viewBox="0 0 24 24" aria-hidden="true"
-        ><path d={iconPath('folder')} /></svg
-      >
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d={iconPath('folder')} />
+      </svg>
       Projects
     </h2>
     <ul class="project-grid">
@@ -102,8 +102,9 @@
           <a class="project-card" href="/projects/{project.slug}/">
             <div class="project-head">
               <span class="project-title">{project.title}</span>
-              {#if project.type}<span class="project-type">{project.type}</span
-                >{/if}
+              {#if project.type}<span class="project-type">
+                  {project.type}
+                </span>{/if}
             </div>
             <p class="project-desc">{project.description}</p>
             <!-- Optional fields are only rendered when data is present, so projects

@@ -34,4 +34,5 @@ Deploys to **GitHub Pages** via `.github/workflows/pages-deploy.yml`. It runs `b
 - No semicolons, single quotes, trailing commas (see `.prettierrc`).
 - Keep the design clean and minimal. There is a single light theme (cream background, blue accent) defined by the tokens on `:root` in `src/app.css`; there is no dark mode or theme toggle.
 - Outbound links always use `externalLink()` for safe `rel`.
-- Do not make commits yourself
+- Do not make commits yourself unless asked
+- Never add `Co-Authored-By` trailers to commits, or "Generated with Claude Code" (or similar) lines to commit messages or PR descriptions

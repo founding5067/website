@@ -6,6 +6,7 @@
   "packageManager": "bun@1.4.3",
   "scripts": {
     "dev": "vite dev",
+    "prebuild": "bun scripts/sync-avatar.ts",
     "build": "vite build",
     "preview": "vite preview",
     "test": "bun test",

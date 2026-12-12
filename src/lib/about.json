@@ -17,6 +17,11 @@
       "label": "LinkedIn",
       "url": "https://www.linkedin.com/in/colebraswell6419",
       "icon": "linkedin"
+    },
+    {
+      "label": "Bluesky",
+      "url": "https://bsky.app/profile/colebraswell.com",
+      "icon": "bluesky"
     }
   ]
 }

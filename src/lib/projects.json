@@ -13,12 +13,12 @@
   {
     "slug": "game-time",
     "title": "Game Time",
-    "description": "A work in progress",
+    "description": "Post when you're playing a game and see when your friends are. Everything stays in your own iCloud.",
     "url": "",
     "type": "iOS app",
     "tags": ["iOS Development"],
     "why": "Wanted to build an app I'd use with my friends.",
-    "stack": "Swift UI, iCloudKit",
+    "stack": "SwiftUI, CloudKit",
     "skills": []
   },
   {
@@ -31,5 +31,16 @@
     "why": "Tired of setting up DateFormatter on every screen.",
     "stack": "Swift 6, SwiftUI",
     "skills": ["Swift Development"]
+  },
+  {
+    "slug": "username-generator",
+    "title": "Username Generator",
+    "description": "A small, private username generator for iPhone, iPad, Mac and Apple Vision Pro.",
+    "url": "",
+    "type": "iOS app",
+    "tags": ["iOS Development"],
+    "why": "Wanted usernames that sound good, made without sending anything anywhere.",
+    "stack": "SwiftUI",
+    "skills": []
   }
 ]

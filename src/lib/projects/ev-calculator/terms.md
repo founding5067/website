@@ -8,4 +8,4 @@ The app's results are estimates. Real charging time, range and cost vary with te
 
 ## Contact
 
-[coledev67@gmail.com](mailto:coledev67@gmail.com)
+[public@colebraswell.com](mailto:public@colebraswell.com)

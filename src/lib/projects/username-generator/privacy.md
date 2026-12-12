@@ -39,4 +39,4 @@ If this ever changes, for example if a feature needs to collect data, this page 
 
 ## Contact
 
-[coledev67@gmail.com](mailto:coledev67@gmail.com)
+[public@colebraswell.com](mailto:public@colebraswell.com)

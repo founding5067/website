@@ -2,7 +2,7 @@ Need help with Cole's EV Calculator, found a bug or have an idea? Here is how to
 
 ## Contact
 
-Questions, bugs or ideas: [coledev67@gmail.com](mailto:coledev67@gmail.com). Please say which device and which version of iOS or macOS you use.
+Questions, bugs or ideas: [public@colebraswell.com](mailto:public@colebraswell.com). Please say which device and which version of iOS or macOS you use.
 
 ## Common questions
 

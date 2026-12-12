@@ -1,4 +1,4 @@
-_Last updated: December 5, 2026_
+_Last updated: December 12, 2026_
 
 GameTime lets you post when you're playing a game and see when your friends are. This page explains what the app keeps, where it keeps it, and who can see it. It covers the iPhone app that was listed on the App Store as "GameTime: Game Session Planner" (called GameTime below).
 
@@ -51,9 +51,13 @@ I use reports only to keep GameTime safe, which is my reason for keeping them. I
 
 I delete a report once I've dealt with it, and no later than 12 months after it was sent. Delete my data does not remove reports. To have a report removed sooner, email me at the address below.
 
-## The game list (GitHub)
+## The game list
 
-The games you pick from come from a file in the [GameTimeSupport repository on GitHub](https://github.com/founding5067/GameTimeSupport), `gametime.json`. The file also says whether GameTime is still running and the oldest app version allowed to run. Name words, avatar emoji, reactions, quick replies and "Free tonight" notes are built into the app. About every two days the app downloads the file from `raw.githubusercontent.com`, and you can also check for a new one in Settings. The request carries nothing about you or your account, but like any web request it reveals your IP address to GitHub. See [GitHub's privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement) for how GitHub handles that. I don't see those requests.
+The games you pick from come from a file on this website, [gametime.json](/projects/game-time/gametime.json). The file also says whether GameTime is still running and the oldest app version allowed to run. Name words, avatar emoji, reactions, quick replies and "Free tonight" notes are built into the app. About once a week the app downloads the file from `colebraswell.com`, and you can also check for a new one in Settings.
+
+Version 2.0 and earlier download the same file about every two days from `raw.githubusercontent.com`, which is run by GitHub.
+
+The request carries nothing about you or your account, but like any web request it reveals your IP address to the companies that deliver the file. This website is hosted on GitHub Pages and reached through Cloudflare, so that is Cloudflare and GitHub, or only GitHub for version 2.0 and earlier. See [Cloudflare's privacy policy](https://www.cloudflare.com/privacypolicy/) and [GitHub's privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement) for how they handle that. I don't use those requests to identify or track anyone.
 
 ## Recap cards
 
@@ -82,7 +86,7 @@ Deleting the app doesn't delete your iCloud data. Use Delete my data first.
 
 ## Where your data is stored
 
-Your iCloud data is stored by Apple, and the game list by GitHub. Both may keep it on servers outside your country. See [Apple's privacy policy](https://www.apple.com/legal/privacy/) for how Apple protects iCloud data.
+Your iCloud data is stored by Apple, and the game list is delivered by GitHub and Cloudflare. They may use servers outside your country. See [Apple's privacy policy](https://www.apple.com/legal/privacy/) for how Apple protects iCloud data.
 
 ## Your rights
 
@@ -96,7 +100,7 @@ GameTime is for adults 18 and older. Where the law requires it, the app asks App
 
 ## Changes
 
-If this policy changes, the date at the top changes with it, and the history is in the [GameTimeSupport repository on GitHub](https://github.com/founding5067/GameTimeSupport).
+If this policy changes, the date at the top changes with it, and the history is in [this website's repository on GitHub](https://github.com/founding5067/website). Versions from before December 12, 2026 are in the [GameTimeSupport repository](https://github.com/founding5067/GameTimeSupport).
 
 ## Contact
 

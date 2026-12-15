@@ -1,10 +1,12 @@
-_Last updated: December 12, 2026_
+_Last updated: December 15, 2026_
 
 Username Generator does not collect, store on a server, share or sell any data about you.
 
 ## What stays on your device
 
-The usernames the app makes are never saved. Only your option choices are remembered, on your device only: things like the number of words, separator, capitalization, theme and length limit, and the word you type under "Your word". A word you keep from a result is forgotten when you close the app. Deleting the app removes everything it saved.
+The usernames the app makes are never saved. Only your option choices are remembered, on your device only: things like the number of words, separator, capitalization, theme and length limit, the word you type under "Your word", your initials, and any words you choose to hide. On Mac, the app also remembers whether to show it in the menu bar. A word you keep from a result is forgotten when you close the app. Deleting the app removes everything it saved.
+
+If you choose Never Use on a word, that word is saved on your device so it can be left out of future usernames. The widget, Safari extension, Control Center control and Shortcuts action read it on your device to leave it out too. It is never sent anywhere. You can see and remove these words under Word filter > Words you hid.
 
 ## What we do not do
 
@@ -28,6 +30,8 @@ Some US state laws (currently California, Texas, Utah, Louisiana and Alabama) as
 ## Siri, Shortcuts and Control Center
 
 If you use Username Generator with Siri, Shortcuts, Spotlight or Control Center, the username is made on your device. Apple handles Siri requests under its own privacy policy.
+
+The widget, including on the Lock Screen, and the Mac menu bar item make usernames on your device in the same way.
 
 ## Children
 

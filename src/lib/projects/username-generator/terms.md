@@ -1,4 +1,4 @@
-_Last updated: December 12, 2026_
+_Last updated: December 15, 2026_
 
 These are the rules for using Username Generator, the app for iPhone, iPad, Mac and Apple Vision Pro. By using the app you agree to them. They sit alongside the [Privacy Policy](/projects/username-generator/privacy/) and Apple's standard [Licensed Application End User License Agreement](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/), which is the license you get to use the app.
 
@@ -30,7 +30,11 @@ When you use a username on a website or in another app, that service's terms app
 
 ## Word list and source code
 
-Words come from the [EFF Large Wordlist](https://www.eff.org/dice) by the Electronic Frontier Foundation, used under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), with some words filtered out. The app's source code is public to read under the [PolyForm Strict 1.0.0](https://polyformproject.org/licenses/strict/1.0.0) license: you may not distribute it or make changes or derivative works, and noncommercial use is permitted. Your right to use the app from the App Store comes from Apple's license above.
+Words come from the [EFF Large Wordlist](https://www.eff.org/dice) by Joseph Bonneau for the Electronic Frontier Foundation, used under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Changed from the original: the dice numbers and hyphens were removed, some words are filtered out, the themes are hand-picked subsets, and the app can respell words. The EFF doesn't endorse this app.
+
+The app's [source code](https://github.com/founding5067/UsernameGenerator) is open source under the [MIT License](https://github.com/founding5067/UsernameGenerator/blob/main/LICENSE). You may use, copy, change and share the code, including in your own apps, as long as you keep the copyright and license notice. The word lists are not covered by the MIT License and stay under CC BY 4.0, so keep their credit if you use them. If you publish your own version, please give it a different name and icon so people don't mistake it for this app.
+
+The MIT License covers the source code. Your right to use the app from the App Store comes from Apple's license above, and these terms apply to the app.
 
 ## No warranty
 
@@ -38,7 +42,7 @@ Username Generator is provided as is. I do my best, but I don't promise that it 
 
 ## Ending your use
 
-You can stop at any time by deleting the app, which removes the option choices it saved on your device. Usernames the app makes are never saved.
+You can stop at any time by deleting the app, which removes the option choices and hidden words it saved on your device. Usernames the app makes are never saved.
 
 ## Changes
 

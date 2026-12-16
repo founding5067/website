@@ -67,7 +67,7 @@ The picture goes where you send it, using the iOS share sheet. I don't receive i
 
 ## What stays on your device
 
-Calendar events, reminders, Live Activities and the widget are made on your device from your sessions. They aren't sent anywhere else. Calendar and notification access are optional, and you can turn them off in Settings or in your device's settings.
+Reminders and the widget are made on your device from your sessions. They aren't sent anywhere else. Notification access is optional, and you can turn it off in Settings or in your device's settings.
 
 ## Purchases
 
@@ -75,7 +75,7 @@ The Supporter Pack is an optional one-time purchase, and Apple handles it. I nev
 
 ## Delete my data
 
-Settings > Delete my data erases your profile, sessions, friends and history from iCloud, and the settings and calendar events saved on your device. Upcoming sessions you host are cancelled, and your friends are told. Then the app starts you fresh with a new random profile. Your purchases aren't affected.
+Settings > Delete my data erases your profile, sessions, friends and history from iCloud, and the settings saved on your device. Upcoming sessions you host are cancelled, and your friends are told. Then the app starts you fresh with a new random profile. Your purchases aren't affected.
 
 It can't remove:
 

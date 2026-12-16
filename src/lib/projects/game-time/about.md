@@ -1,4 +1,4 @@
-Game Time is an iPhone app for telling your friends when you're playing a game, and seeing when they are. Post a session, see who's in, and stop texting "anyone on tonight?"
+GameTime is an iPhone app for telling your friends when you're playing a game, and seeing when they are. Post a session, see who's in, and stop texting "anyone on tonight?"
 
 ## What it does
 
@@ -7,8 +7,8 @@ Game Time is an iPhone app for telling your friends when you're playing a game, 
 - **Free now.** Flip one switch to show friends you're free, with a quick note. It ends by itself.
 - **React without typing.** Reactions and quick replies are picked from a fixed list, so nothing rude can show up.
 - **Friends and groups.** Add friends with an invite link, nickname them, and make groups for different crowds. Mute, remove or block anyone.
-- **Reminders and notifications.** Get a heads-up when a friend posts or changes a session, and before one starts. Add sessions to your calendar.
-- **Widgets, Live Activities and Shortcuts** for checking in without opening the app.
+- **Reminders and notifications.** Get a heads-up when a friend posts or changes a session, and before one starts.
+- **Widgets and Shortcuts** for checking in without opening the app.
 - **Recap cards.** When a session ends, share a picture of who played and for how long.
 
 ## Private by design

@@ -67,7 +67,7 @@ The picture goes where you send it, using the iOS share sheet. I don't receive i
 
 ## What stays on your device
 
-Calendar events, reminders, Live Activities and the widget are made on your device from your sessions. They aren't sent anywhere else. Calendar and notification access are optional, and you can turn them off in Settings or in your device's settings.
+Calendar events, reminders and the widget are made on your device from your sessions. They aren't sent anywhere else. Calendar and notification access are optional, and you can turn them off in Settings or in your device's settings.
 
 ## Purchases
 

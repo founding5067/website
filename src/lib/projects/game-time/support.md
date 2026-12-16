@@ -44,15 +44,13 @@ Email me at [public@colebraswell.com](mailto:public@colebraswell.com). Include y
 
 **Can I skip typing the same game each time?** Yes. Pick up to 20 favorite games in Settings > Sessions. You can also set a default platform, a player limit, Crossplay and how long sessions usually last.
 
-## Notifications, widgets and Live Activities
+## Notifications and widgets
 
 **How do I choose which notifications I get?** Go to Settings > Notifications. You can be told when a friend posts a session, when someone joins yours, or when one you joined changes or is cancelled. If nothing arrives, check that notifications are on for GameTime in the iPhone Settings app.
 
 **Notifications arrive late, or not at all.** These come through iCloud, which can delay them. They also stop if you force-quit GameTime from the app switcher, so leave it running in the background.
 
 **How do I get a reminder before a session?** Turn on reminders in Settings > Notifications and choose how far ahead you want one.
-
-**Why didn't a Live Activity show up?** iOS only lets a Live Activity start while GameTime is open. It starts when you open the app near start time, or from a reminder. Check that Live Activities are turned on in Settings > Notifications and in the iPhone Settings app.
 
 **Are there widgets?** Yes. You can add widgets that show your next session, what friends are playing, and who is free right now, plus a button to say you're free. Long-press your Home Screen, tap Edit, then Add Widget, and search for GameTime.
 

@@ -1,4 +1,4 @@
-_Last updated: December 12, 2026_
+_Last updated: December 19, 2026_
 
 GameTime lets you post when you're playing a game and see when your friends are. This page explains what the app keeps, where it keeps it, and who can see it. It covers the iPhone app that was listed on the App Store as "GameTime: Game Session Planner" (called GameTime below).
 
@@ -67,7 +67,7 @@ The picture goes where you send it, using the iOS share sheet. I don't receive i
 
 ## What stays on your device
 
-Reminders and the widget are made on your device from your sessions. They aren't sent anywhere else. Notification access is optional, and you can turn it off in Settings or in your device's settings.
+Reminders and the widget are made on your device from your sessions. They aren't sent anywhere else. The same goes for your device's search and Siri: GameTime gives them the game, the time and the platform of your upcoming sessions, with no names, so you can find a session or ask Siri about it. That stays on your device, and it is removed when you sign out or delete your data. Notification access is optional, and you can turn it off in Settings or in your device's settings.
 
 ## Purchases
 
@@ -100,7 +100,7 @@ GameTime is for adults 18 and older. Where the law requires it, the app asks App
 
 ## Changes
 
-If this policy changes, the date at the top changes with it, and the history is in [this website's repository on GitHub](https://github.com/founding5067/website). Versions from before December 12, 2026 are in the [GameTimeSupport repository](https://github.com/founding5067/GameTimeSupport).
+If this policy changes, the date at the top changes with it, and the history is in [this website's repository on GitHub](https://github.com/founding5067/website).
 
 ## Contact
 

@@ -1,4 +1,4 @@
-_Last updated: December 19, 2026_
+_Last updated: December 23, 2026_
 
 GameTime lets you post when you're playing a game and see when your friends are. This page explains what the app keeps, where it keeps it, and who can see it. It covers the iPhone app that was listed on the App Store as "GameTime: Game Session Planner" (called GameTime below).
 
@@ -17,9 +17,9 @@ GameTime uses CloudKit, Apple's iCloud storage for apps. Everything below is sav
 
 - Your profile: display name, emoji, color, and any ring or effect you picked. When you say you're free tonight, that and the note you chose are saved on your profile too.
 - Sessions you host, who is on each one, and your copies of past sessions.
-- Your all-time Hosted and Joined totals.
+- Your all-time Hosted and Joined totals, and the stats you share with friends (see below). The app works your stats out on your device from your copies of past sessions.
 - Reactions and quick replies you leave on a session. They are picked from a fixed list, so you never type them.
-- Settings that follow your account: Hide my stats, My games, new session defaults, the clock, and your notification switches.
+- Settings that follow your account: Hide my stats, which stats friends can see, My games, new session defaults, the clock, and your notification switches.
 - Your nicknames for friends, your muted and blocked lists, and your friend groups (each group's name and who is in it). These are never shared.
 
 ## What your friends can see
@@ -29,7 +29,10 @@ When you accept someone's invite link, or they accept yours, you each share a re
 - Your profile, including whether you're free tonight and your note, and your sessions.
 - Reactions and quick replies on a session. They are saved with the session's signups, so the people on that session can see them.
 - Who is on each session.
-- Your Hosted and Joined totals, unless you turn on Hide my stats.
+- Your stats. Unless you turn them off, friends see your Hosted and Joined totals, how many sessions you've played and their total planned time, your five most played games (with sessions and time for each), your weekly streaks, and your badges.
+- Two more stats, only if you turn them on: the day of the week you usually play, and how many sessions you had on each day of the last 12 weeks.
+
+Each stat has its own switch in Settings > Privacy, and Hide my stats turns them all off. Your stats never show friends who you play with or how many friends you have. They do count sessions you posted to a friend group, so your most played games can include a game you only post there.
 
 If you post a session to a friend group, only the friends in that group can see it. They can't see the group's name. People who aren't your friends can't see your sessions or profile. Anyone with your invite link can become your friend, so share it carefully. You can remove or block a friend from their profile at any time, and that ends their access.
 
@@ -61,7 +64,9 @@ The request carries nothing about you or your account, but like any web request 
 
 ## Recap cards
 
-When a session you were on ends, you can share a recap card: a picture made on your device. It shows the game, the date and length, the names of the people who were on it, and, unless you turn on Hide my stats, how many times you've played that game and your Hosted and Joined totals. It uses each person's display name, never your nicknames for them.
+When a session you were on ends, you can share a recap card: a picture made on your device. It shows the game, the date and length, the session's tags, the names of the people who were on it, how many times you've played that game, and how many times you've played with the friend on it you play with most, by name. Hide my stats leaves both counts off. Turning off Top games leaves off just the times you've played the game, and turning off Session time leaves off just the times you've played with that friend. The card uses each person's display name, never your nicknames for them.
+
+You can also share a recap of a month. It shows how many sessions you played, their total time, how many friends you played with and your most played games, with nobody's name on it. Stats you've turned off are left out, and you can't share one while Hide my stats is on.
 
 The picture goes where you send it, using the iOS share sheet. I don't receive it, and once it's sent I can't take it back or control who sees it. Share it only with people you're comfortable showing those names to.
 

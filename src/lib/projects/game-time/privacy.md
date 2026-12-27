@@ -1,4 +1,4 @@
-_Last updated: December 23, 2026_
+_Last updated: December 26, 2026_
 
 GameTime lets you post when you're playing a game and see when your friends are. This page explains what the app keeps, where it keeps it, and who can see it. It covers the iPhone app that was listed on the App Store as "GameTime: Game Session Planner" (called GameTime below).
 
@@ -15,7 +15,9 @@ GameTime lets you post when you're playing a game and see when your friends are.
 
 GameTime uses CloudKit, Apple's iCloud storage for apps. Everything below is saved in your private iCloud database, under your Apple Account. I (the developer) have no access to it.
 
-- Your profile: display name, emoji, color, and any ring or effect you picked. When you say you're free tonight, that and the note you chose are saved on your profile too.
+- Your profile: display name, emoji, color, and any ring or effect you picked. When you say you're free now, or plan times you'll be free, the times and the notes you chose are saved on your profile too.
+- The platforms you say you play on, if you pick any in Edit profile.
+- The games you say you want to play, if you add any in Edit profile.
 - Sessions you host, who is on each one, and your copies of past sessions.
 - Your all-time Hosted and Joined totals, and the stats you share with friends (see below). The app works your stats out on your device from your copies of past sessions.
 - Reactions and quick replies you leave on a session. They are picked from a fixed list, so you never type them.
@@ -26,7 +28,9 @@ GameTime uses CloudKit, Apple's iCloud storage for apps. Everything below is sav
 
 When you accept someone's invite link, or they accept yours, you each share a read-only copy of your sessions and profile with the other, and a place where friends can add themselves to a session. Friends can see:
 
-- Your profile, including whether you're free tonight and your note, and your sessions.
+- Your profile, including whether you're free now, the times you've planned to be free and your notes, and your sessions.
+- The platforms you've picked in Edit profile. If you pick none, nothing is shown.
+- The games you've added in Edit profile as ones you want to play. If you add none, nothing is shown.
 - Reactions and quick replies on a session. They are saved with the session's signups, so the people on that session can see them.
 - Who is on each session.
 - Your stats. Unless you turn them off, friends see your Hosted and Joined totals, how many sessions you've played and their total planned time, your five most played games (with sessions and time for each), your weekly streaks, and your badges.
@@ -56,7 +60,7 @@ I delete a report once I've dealt with it, and no later than 12 months after it 
 
 ## The game list
 
-The games you pick from come from a file on this website, [gametime.json](/projects/game-time/gametime.json). The file also says whether GameTime is still running and the oldest app version allowed to run. Name words, avatar emoji, reactions, quick replies and "Free tonight" notes are built into the app. About once a week the app downloads the file from `colebraswell.com`, and you can also check for a new one in Settings.
+The games you pick from come from a file on this website, [gametime.json](/projects/game-time/gametime.json). The file also says whether GameTime is still running and the oldest app version allowed to run. Name words, avatar emoji, reactions, quick replies and Free now notes are built into the app. About once a week the app downloads the file from `colebraswell.com`, and you can also check for a new one in Settings.
 
 Version 2.0 and earlier download the same file about every two days from `raw.githubusercontent.com`, which is run by GitHub.
 
@@ -73,6 +77,10 @@ The picture goes where you send it, using the iOS share sheet. I don't receive i
 ## What stays on your device
 
 Reminders and the widget are made on your device from your sessions. They aren't sent anywhere else. The same goes for your device's search and Siri: GameTime gives them the game, the time and the platform of your upcoming sessions, with no names, so you can find a session or ask Siri about it. That stays on your device, and it is removed when you sign out or delete your data. Notification access is optional, and you can turn it off in Settings or in your device's settings.
+
+## Suggested games
+
+When you look at when your friends are free, the app can suggest a game from the most played games each of you shares. That's worked out on your device. If your device has Apple Intelligence, its on-device model is asked which platforms a game is on, and which game best fits the note a friend put on their free time. It gets only game titles and the note, never names or stats, and nothing is sent to Apple or to me.
 
 ## Purchases
 

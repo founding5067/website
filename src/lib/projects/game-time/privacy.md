@@ -1,4 +1,4 @@
-_Last updated: December 26, 2026_
+_Last updated: December 27, 2026_
 
 GameTime lets you post when you're playing a game and see when your friends are. This page explains what the app keeps, where it keeps it, and who can see it. It covers the iPhone app that was listed on the App Store as "GameTime: Game Session Planner" (called GameTime below).
 
@@ -17,11 +17,11 @@ GameTime uses CloudKit, Apple's iCloud storage for apps. Everything below is sav
 
 - Your profile: display name, emoji, color, and any ring or effect you picked. When you say you're free now, or plan times you'll be free, the times and the notes you chose are saved on your profile too.
 - The platforms you say you play on, if you pick any in Edit profile.
-- The games you say you want to play, if you add any in Edit profile.
+- Your list of games you want to play, and whether friends can see it. While they can, a copy of the list is on your profile.
 - Sessions you host, who is on each one, and your copies of past sessions.
 - Your all-time Hosted and Joined totals, and the stats you share with friends (see below). The app works your stats out on your device from your copies of past sessions.
 - Reactions and quick replies you leave on a session. They are picked from a fixed list, so you never type them.
-- Settings that follow your account: Hide my stats, which stats friends can see, My games, new session defaults, the clock, and your notification switches.
+- Settings that follow your account: Hide my stats, which stats friends can see, new session defaults, the clock, and your notification switches.
 - Your nicknames for friends, your muted and blocked lists, and your friend groups (each group's name and who is in it). These are never shared.
 
 ## What your friends can see
@@ -30,7 +30,7 @@ When you accept someone's invite link, or they accept yours, you each share a re
 
 - Your profile, including whether you're free now, the times you've planned to be free and your notes, and your sessions.
 - The platforms you've picked in Edit profile. If you pick none, nothing is shown.
-- The games you've added in Edit profile as ones you want to play. If you add none, nothing is shown.
+- The games you want to play, unless you turn off Show on my profile in Settings > Sessions > Games I want to play. This is the list that was called My games before version 2.5, when only you could see it. The example games the list starts with aren't shown.
 - Reactions and quick replies on a session. They are saved with the session's signups, so the people on that session can see them.
 - Who is on each session.
 - Your stats. Unless you turn them off, friends see your Hosted and Joined totals, how many sessions you've played and their total planned time, your five most played games (with sessions and time for each), your weekly streaks, and your badges.

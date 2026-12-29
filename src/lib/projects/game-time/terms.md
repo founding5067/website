@@ -1,6 +1,6 @@
 _Last updated: December 12, 2026_
 
-These are the rules for using GameTime. By using the app you agree to them. They sit alongside the [Privacy Policy](/projects/game-time/privacy/) and Apple's [standard Licensed Application End User License Agreement](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/). They cover the iPhone app that was listed on the App Store as "GameTime: Game Session Planner" (called GameTime below).
+These are the rules for using GameTime. By using the app you agree to them. They sit alongside the [Privacy Policy](/projects/game-time/privacy/) and Apple's [standard Licensed Application End User License Agreement](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/). They cover the iPhone app that is listed on the App Store as "GameTime: Game Session Planner" (called GameTime below).
 
 ## The short version
 

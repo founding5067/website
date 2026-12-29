@@ -1,6 +1,6 @@
 _Last updated: December 27, 2026_
 
-GameTime lets you post when you're playing a game and see when your friends are. This page explains what the app keeps, where it keeps it, and who can see it. It covers the iPhone app that was listed on the App Store as "GameTime: Game Session Planner" (called GameTime below).
+GameTime lets you post when you're playing a game and see when your friends are. This page explains what the app keeps, where it keeps it, and who can see it. It covers the iPhone app that is listed on the App Store as "GameTime: Game Session Planner" (called GameTime below).
 
 ## The short version
 

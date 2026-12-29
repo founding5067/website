@@ -1,4 +1,4 @@
-_Last updated: December 27, 2026_
+_Last updated: December 30, 2026_
 
 GameTime lets you post when you're playing a game and see when your friends are. This page explains what the app keeps, where it keeps it, and who can see it. It covers the iPhone app that is listed on the App Store as "GameTime: Game Session Planner" (called GameTime below).
 
@@ -15,12 +15,14 @@ GameTime lets you post when you're playing a game and see when your friends are.
 
 GameTime uses CloudKit, Apple's iCloud storage for apps. Everything below is saved in your private iCloud database, under your Apple Account. I (the developer) have no access to it.
 
-- Your profile: display name, emoji, color, and any ring or effect you picked. When you say you're free now, or plan times you'll be free, the times and the notes you chose are saved on your profile too.
+- Your profile: display name, emoji, color, and any looks you picked, such as a ring, effect, background, theme or name signature. When you say you're free now, or plan times you'll be free, the times and the notes you chose are saved on your profile too.
 - The platforms you say you play on, if you pick any in Edit profile.
 - Your list of games you want to play, and whether friends can see it. While they can, a copy of the list is on your profile.
 - Sessions you host, who is on each one, and your copies of past sessions.
 - Your all-time Hosted and Joined totals, and the stats you share with friends (see below). The app works your stats out on your device from your copies of past sessions.
 - Reactions and quick replies you leave on a session. They are picked from a fixed list, so you never type them.
+- Polls you post on which game to play. Your vote in a poll is saved in the host's iCloud with that session's signups, like joining a session is.
+- If you have GameTime Pro, that one of your devices has it and until when, so your other devices keep your Pro looks. Friends can't see this.
 - Settings that follow your account: Hide my stats, which stats friends can see, new session defaults, the clock, and your notification switches.
 - Your nicknames for friends, your muted and blocked lists, and your friend groups (each group's name and who is in it). These are never shared.
 
@@ -32,6 +34,7 @@ When you accept someone's invite link, or they accept yours, you each share a re
 - The platforms you've picked in Edit profile. If you pick none, nothing is shown.
 - The games you want to play, unless you turn off Show on my profile in Settings > Sessions > Games I want to play. This is the list that was called My games before version 2.5, when only you could see it. The example games the list starts with aren't shown.
 - Reactions and quick replies on a session. They are saved with the session's signups, so the people on that session can see them.
+- Your vote in a poll. Everyone who can see the session sees the votes. Your friends see your vote with your name, and people who aren't your friends see only that someone voted.
 - Who is on each session.
 - Your stats. Unless you turn them off, friends see your Hosted and Joined totals, how many sessions you've played and their total planned time, your five most played games (with sessions and time for each), your weekly streaks, and your badges.
 - Two more stats, only if you turn them on: the day of the week you usually play, and how many sessions you had on each day of the last 12 weeks.
@@ -60,7 +63,7 @@ I delete a report once I've dealt with it, and no later than 12 months after it 
 
 ## The game list
 
-The games you pick from come from a file on this website, [gametime.json](/projects/game-time/gametime.json). The file also says whether GameTime is still running and the oldest app version allowed to run. Name words, avatar emoji, reactions, quick replies and Free now notes are built into the app. About once a week the app downloads the file from `colebraswell.com`, and you can also check for a new one in Settings.
+The games you pick from come from a file on this website, [gametime.json](/projects/game-time/gametime.json). The file also says whether GameTime is still running, the oldest app version allowed to run, and whether GameTime Pro and the Supporter Pack are for sale. Name words, avatar emoji, reactions, quick replies and Free now notes are built into the app. About once a week the app downloads the file from `colebraswell.com`, and you can also check for a new one in Settings.
 
 Version 2.0 and earlier download the same file about every two days from `raw.githubusercontent.com`, which is run by GitHub.
 
@@ -84,7 +87,7 @@ When you look at when your friends are free, the app can suggest a game from the
 
 ## Purchases
 
-The Supporter Pack is an optional one-time purchase, and Apple handles it. I never see your payment details. The heart badge it adds is part of your profile, so your friends see it.
+GameTime Pro and the Supporter Pack are optional, and Apple handles both. I never see your payment details. The looks you pick with Pro and the Supporter Pack's heart badge are part of your profile, so your friends see them.
 
 ## Delete my data
 

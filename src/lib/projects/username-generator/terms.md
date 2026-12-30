@@ -1,4 +1,4 @@
-_Last updated: December 15, 2026_
+_Last updated: December 29, 2026_
 
 These are the rules for using Username Generator, the app for iPhone, iPad, Mac and Apple Vision Pro. By using the app you agree to them. They sit alongside the [Privacy Policy](/projects/username-generator/privacy/) and Apple's standard [Licensed Application End User License Agreement](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/), which is the license you get to use the app.
 
@@ -18,7 +18,7 @@ A generated username is not reserved for you. The same name may already be taken
 
 ## Word filter
 
-The app skips words that are crude, violent or otherwise unsuitable for a public username, and made-up words are checked against the same filter. No filter is perfect. A username can still read badly, resemble a real word or name, or mean something unintended in another language. Check a username before you use it. If you turn on Include filtered words, you take responsibility for the results.
+The app uses word lists chosen to suit a public username, and made-up words are checked against a filter. No filter is perfect. A username can still read badly, resemble a real word or name, or mean something unintended in another language. Check a username before you use it.
 
 ## Site rules
 
@@ -28,11 +28,9 @@ Site rules such as the length limit and letters-and-numbers-only are a convenien
 
 When you use a username on a website or in another app, that service's terms apply. I'm not responsible for those services, for being refused an account, or for anything that happens to an account you create with a generated name.
 
-## Word list and source code
+## Source code
 
-Words come from the [EFF Large Wordlist](https://www.eff.org/dice) by Joseph Bonneau for the Electronic Frontier Foundation, used under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Changed from the original: the dice numbers and hyphens were removed, some words are filtered out, the themes are hand-picked subsets, and the app can respell words. The EFF doesn't endorse this app.
-
-The app's [source code](https://github.com/founding5067/UsernameGenerator) is open source under the [MIT License](https://github.com/founding5067/UsernameGenerator/blob/main/LICENSE). You may use, copy, change and share the code, including in your own apps, as long as you keep the copyright and license notice. The word lists are not covered by the MIT License and stay under CC BY 4.0, so keep their credit if you use them. If you publish your own version, please give it a different name and icon so people don't mistake it for this app.
+The app's [source code](https://github.com/founding5067/UsernameGenerator) is open source under the [MIT License](https://github.com/founding5067/UsernameGenerator/blob/main/LICENSE). You may use, copy, change and share the code, including in your own apps, as long as you keep the copyright and license notice. If you publish your own version, please give it a different name and icon so people don't mistake it for this app.
 
 The MIT License covers the source code. Your right to use the app from the App Store comes from Apple's license above, and these terms apply to the app.
 

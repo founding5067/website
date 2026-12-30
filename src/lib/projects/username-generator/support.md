@@ -16,6 +16,14 @@ Email me at [public@colebraswell.com](mailto:public@colebraswell.com). Please sa
 
 **How do I stop a word from showing up?** Press and hold a username (right-click on Mac) and choose Never Use, then the word. It won't come up again in the app, widget, Safari extension, Control Center or Shortcuts. To bring it back, go to Word filter > Words you hid, swipe left on the word (right-click on Mac) and choose Show Again, or tap Show All Again.
 
+**What does Surprise Me do?** It picks a random style for you, such as a theme, separator and capitalization. Your word, initials, Avoid lookalikes, site rules and word filter stay as they are.
+
+**How do I start over?** Choose Reset Options to put everything back to the defaults. Words you hid stay hidden.
+
+**What does Avoid lookalikes do?** It leaves out characters that are easy to mix up: 0 and O, and 1, l and I. Your own word and initials are kept, but stay lowercase if a capital would add one of these. If a theme has too few suitable words, the app adds words from its full list.
+
+**Can I hear a username?** Press and hold it (right-click on Mac) and choose Read Aloud. Digits are read one at a time.
+
 **What is gamer style?** Turn on Gamer style to wrap usernames like xX_QuietOtter_Xx. With Letters and numbers only on, it becomes xXQuietOtterXx.
 
 **Can the numbers go first?** Yes. Under Numbers, set Numbers go at the to Start for usernames like 4821QuietOtter.

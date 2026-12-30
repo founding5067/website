@@ -38,11 +38,11 @@ Email me at [public@colebraswell.com](mailto:public@colebraswell.com). Include y
 
 **How do I leave a session I joined?** Open it and tap Leave Session.
 
-**How do I make a session repeat?** Set Repeat when you create the session. Repeats are posted as they get close. Manage them, or stop one, in Settings > Sessions > Repeating sessions.
+**How do I make a session repeat?** Repeating sessions need Pro. Set Repeat when you create the session. Repeats are posted as they get close. Manage them, or stop one, in Settings > Sessions > Repeating sessions.
 
-**What is "I'm free now"?** It tells your friends you're up for a game right now. Turn it on from the Sessions tab, add a note, and choose how long you're free. You can also use the widget or a shortcut.
+**What is "I'm free now"?** It tells your friends you're up for a game right now. Turn it on from the Free Time tab, add a note, and choose how long you're free. You can also use the widget or a shortcut.
 
-**Can I skip typing the same game each time?** Yes. Pick up to 20 favorite games in Settings > Sessions. You can also set a default platform, a player limit, Crossplay and how long sessions usually last.
+**Can I skip typing the same game each time?** Yes. Add up to 5 games, or 20 with Pro, in Settings > Sessions > Games I want to play. Friends see that list on your profile unless you turn off Show on my profile. You can also set a default platform, a player limit, Crossplay and how long sessions usually last.
 
 ## Notifications and widgets
 
@@ -53,6 +53,20 @@ Email me at [public@colebraswell.com](mailto:public@colebraswell.com). Include y
 **How do I get a reminder before a session?** Turn on reminders in Settings > Notifications and choose how far ahead you want one.
 
 **Are there widgets?** Yes. You can add widgets that show your next session, what friends are playing, and who is free right now, plus a button to say you're free. Long-press your Home Screen, tap Edit, then Add Widget, and search for GameTime.
+
+## GameTime Pro
+
+**What is GameTime Pro?** An optional upgrade. It adds avatar rings, effects and backgrounds, profile and session themes, name signatures, more app icons, repeating sessions, game polls, calendar sync, Live Activities, larger widgets and higher limits. You can subscribe by the month or year, or buy Pro forever once. The app shows the price and everything included before you buy.
+
+**How do I cancel or change my subscription?** Open Settings in GameTime and tap Manage subscription, or go to Settings > your name > Subscriptions on your iPhone. Cancel at least 24 hours before it renews. Pro stays on until the end of the period you've paid for.
+
+**I bought Pro, but it isn't on.** Open Settings in GameTime and tap Restore purchases while signed in to the Apple Account that bought it.
+
+**I bought Pro forever. Is my subscription cancelled?** No. It keeps renewing until you cancel it, so do that in Manage subscription.
+
+**What happens if my Pro ends?** Pro features turn off, Pro looks come off your profile and repeating sessions pause. You keep your extra groups, guests and templates, but you can't add more while you're over the free limit. Sessions you've already posted stay.
+
+**Do my friends need Pro to vote in a poll?** No. Posting a poll needs Pro, but anyone who joins the session can vote.
 
 ## Supporter Pack and recaps
 

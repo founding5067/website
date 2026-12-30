@@ -26,7 +26,7 @@ Email me at [public@colebraswell.com](mailto:public@colebraswell.com). Please sa
 
 **A site rejects my username.** Use Site rules. Turn on Limit length to cap it (6 to 30 characters), or Letters and numbers only to drop punctuation. If a limit is tight, digits and then words are dropped so every result fits.
 
-**Why don't I see certain words?** Some words are left out because they are crude, violent or otherwise unsuitable for a public username. You can turn on Include filtered words to allow them.
+**Why don't I see certain words?** The app only uses words from its own lists, which are chosen to suit a public username.
 
 **How do I turn on the keyboard?** On iPhone or iPad, open Settings > General > Keyboard > Keyboards > Add New Keyboard > Username Keyboard. Then tap the globe key in any app to switch to it and tap a username to type it. It never asks for Full Access, so it cannot use the network.
 
